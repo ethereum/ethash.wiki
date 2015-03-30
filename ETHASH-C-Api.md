@@ -1,4 +1,4 @@
-This is just a documentation of the request of the C API that gavin made in #11
+This is just a documentation of the request of the C API that gavin made in [this PR](https://github.com/ethereum/ethash/pull/11)
 
 ```
 typedef int(*Callback)(unsigned);
