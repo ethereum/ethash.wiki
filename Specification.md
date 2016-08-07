@@ -1,0 +1,1 @@
+See the official wiki: https://github.com/ethereum/wiki/wiki/Ethash
